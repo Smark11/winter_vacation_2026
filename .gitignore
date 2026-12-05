@@ -1,0 +1,8 @@
+# The repo is the published site only. The page is built locally from
+# build/ and research/, which stay out of it.
+build/
+research/
+img/*.credit.json
+img/home-simsbury.jpg
+.claude/
+.DS_Store
